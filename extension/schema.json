@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "allowedHosts": {
+      "title": "Sites where the XSLT polyfill runs",
+      "description": "Match patterns, which can include a path, e.g. https://example.org/reports/*, https://intranet.contoso.com/* or *://*.contoso.com/*",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowUserSites": {
+      "title": "Allow users to enable the polyfill on other sites",
+      "description": "Defaults to true. Set to false to restrict the polyfill to allowedHosts only.",
+      "type": "boolean"
+    }
+  }
+}
